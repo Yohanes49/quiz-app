@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScript Quiz - Question</title>
+    <link rel="stylesheet" href="style2.css" />
+  </head>
+  <body>
+    <main class="quiz-container">
+      <section class="quiz-card">
+        <div class="quiz-top">
+          <span id="question-count">Question 1 of 100</span>
+          <span id="timer">15s left</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" id="progress"></div>
+        </div>
+
+        <h2 id="question">
+          1 What is the study of imitating biological systems and natural
+          designs to solve human engineering problems?
+        </h2>
+        <div class="options" id="options">
+          <button class="option">A.Bioinformatics</button>
+          <button class="option">B.Bioremediation</button>
+          <button class="option">C.Biomimicry</button>
+          <button class="option">D.Biometrics</button>
+        </div>
+        <div id="descriptions" hidden>
+          <h3>Answer: <span id="correctOption"></span></h3>
+          <p id="description"></p>
+        </div>
+        <div class="quiz-bottom">
+          <button class="next-btn" id="next-btn">Next question</button>
+        </div>
+      </section>
+      <section id="result-container" hidden></section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
